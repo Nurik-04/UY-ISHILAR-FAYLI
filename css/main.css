@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+
+}
+.container {
+    /* background-color: black; */
+    /* height: 100000px; */
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 1px dashed black;
+}
+.main__container {
+    margin: 0 auto;
+    max-width: 1100px;
+    background-image: url(../img/back.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 620px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px dashed rebeccapurple;
+    transition: all 0.3s;
+}
+.kirish {
+    width: 700px;
+    height: 75px;
+    backdrop-filter: blur(5px);
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+.kirish:hover {
+    box-shadow: 7px 7px 50px #eeb5f6;
+    transform: scale(1.1);
+}
+/* .title {
+    width: 250px;
+    height: 35px;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 100%;
+    color: #e973f8;
+} */
+.input {
+    width: 200px;
+    height: 35px;
+    color: rgb(3, 14, 4);
+    font-size: 17px;
+    border: 1px dashed rgb(43, 193, 26);
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    background-color: plum;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+}
+.input:hover {
+    font-size: 20px;
+    transform: scale(1.1);
+    background-color: #eeb5f6;
+}
+.btn {
+    width: 100px;
+    height: 35px;
+    display: inline-block;
+    align-items: center;
+    background-image: linear-gradient(144deg, #af40ff, #5b42f3 50%, #00ddeb);
+    border: 0;
+    border-radius: 8px;
+    box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+    box-sizing: border-box;
+    color: #43ec49;
+    display: flex;
+    font-size: 18px;
+    justify-content: center;
+    line-height: 1em;
+    max-width: 100%;
+    min-width: 140px;
+    padding: 3px;
+    text-decoration: none;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.3s;
+    letter-spacing: 1px;
+}
+.btn:active,
+.btn:hover {
+    outline: 0;
+    transform: scale(1.1);
+}
+.btn span {
+    background-color: rgb(5, 6, 45);
+    padding: 16px 24px;
+    border-radius: 6px;
+    width: 100%;
+    height: 100%;
+    transition: 300ms;
+}
+.btn:hover span {
+    background: none;
+}
+.btn:active {
+    transform: scale(0.9);
+}
+/* ------------------------------------------------------ */
+.counter {
+    width: 250px;
+    height: 250px;
+    backdrop-filter: blur(10px);
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s;
+}
+.counter:hover {
+    box-shadow: 7px 7px 50px #eeb5f6;
+    transition: all 0.3s;
+    transform: scale(1.1);
+}
+.num {
+    width: 50px;
+    height: 50px;
+    backdrop-filter: invert(80px);
+    text-align: center;
+    align-content: center;
+    font-size: 50px;
+    margin-bottom: 50px;
+    transition: all 0.3s;
+    /* color: blue; */
+}
+.num:hover {
+    text-shadow: 5px 5px 5px rgb(155, 168, 136);
+}
+.b__lar {
+    display: inline-block;
+    width: 100%;
+    height: 35px;
+    display: flex;
+    justify-content: space-around;
+}
+.btn__1 {
+    width: 50px;
+    height: 100%;
+    border-radius: 10px;
+    border: 1px dashed pink;
+    font-size: 25px;
+    background-color: paleturquoise;
+    transition: all 0.3s;
+}
+.btn__1:hover {
+    transform: scale(1.1);
+}
+.reset {
+    width: 100px;
+    height: 100%;
+    border-radius: 10px;
+    border: 1px dashed pink;
+    font-size: 20px;
+    background-color: pink;
+    transition: all 0.3s;
+}
+.reset:hover {
+    transform: scale(1.1);
+    background-color: white;
+    color: red;
+}
+/* ------------------------------------------------------------ */
+/* ------------------------------------------------------------ */
+.list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #00ddeb;
+}
+.item{
+    background-color: rgb(205, 50, 50);
+    border: 1px solid red;
+    margin-bottom: 20px;
+    border-radius: 30px;
+    text-align: center;
+    color: white;
+    padding-bottom: 20px;
+}
+.img{
+    border-radius: 30px;
+    margin-bottom: 10px;
+}
+.title{
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+.text{
+    color: greenyellow;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.bold{
+    color: yellow;
+    font-size: 25px;
+}
+.div{
+    display: flex;
+}
