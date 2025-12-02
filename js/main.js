@@ -54,171 +54,191 @@
 // console.log(x);
 // ------------------------------------------------------------------
 // ------------------------------------------------------------------
-const data = [
-    {
-        img: "../img/choynak.jpg",
-        title: "Choynak",
-        text: "Bu yangi tavar",
-        narxi: "15000 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Kitob",
-        text: "Bu yangi tavar",
-        narxi: "10000 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Choy",
-        text: "Bu yangi tavar",
-        narxi: "1000 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Chontak",
-        text: "Bosh",
-        narxi: "0 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Chinni",
-        text: "Bu yangi tavar",
-        narxi: "150000 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Pioz",
-        text: "Bu tavar bozordan",
-        narxi: "5999 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Oy",
-        text: "Bu yangi tavar qomagan",
-        narxi: "Be baxo"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Chualchang",
-        text: "Bu yangi tavar",
-        narxi: "0 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Ertak",
-        text: "Bu yangi tavar",
-        narxi: "500 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "On sakkiz",
-        text: "Bu yangi tavar",
-        narxi: "18000 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Teskari",
-        text: "Bu yangi tavar",
-        narxi: "00051 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Bugagagaga",
-        text: "Bu yangi tavar",
-        narxi: "Be baxo"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Choynak",
-        text: "Bu yangi tavar",
-        narxi: "15000 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Kitob",
-        text: "Bu yangi tavar",
-        narxi: "10000 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Choy",
-        text: "Bu yangi tavar",
-        narxi: "1000 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Chontak",
-        text: "Bosh",
-        narxi: "0 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Chinni",
-        text: "Bu yangi tavar",
-        narxi: "150000 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Pioz",
-        text: "Bu tavar bozordan",
-        narxi: "5999 som"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Oy",
-        text: "Bu yangi tavar qomagan",
-        narxi: "Be baxo"
-    },
-    {
-        img: "../img/choynak.jpg",
-        title: "Chualchang",
-        text: "Bu yangi tavar",
-        narxi: "0 som"
-    },
-]
-function addUser() {
-    let result = "";
-    setTimeout(() => {
-        data.forEach((user) => {
-            result += `<li class="item" >
-            <img class="img" src="${user.img}">
-            <h1 class="title"> ${user.title}</h1>
-            <p class="text"> ${user.text}</p>
-            <b class="bold"> ${user.narxi}</b>
-            <h1 class="h1">0</h1>
-            <div class="div">
-                <button class="qoshish btn" >+</button>
-                <button class="resett  btn" >0</button>
-                <button class="ayirish btn" >-</button>
-            </div>
-            </li>`
-        })
-        document.getElementById("list").innerHTML = result;
-        // 
-        document.querySelectorAll(".item").forEach((item) => {
-            let nomber = item.querySelector(".h1")
-            let nol = 0;
-            let qoshish = item.querySelector(".qoshish")
-            qoshish.addEventListener("click", () => {
-                nol++;
-                nomber.textContent = nol;
-            });
-            let ayirish = item.querySelector(".ayirish")
-            ayirish.addEventListener("click", () => {
-                nol--;
-                nomber.textContent = nol;
-            });
-            let reset = item.querySelector(".resett")
-            reset.addEventListener("click", () => {
-                nol = 0;
-                nomber.textContent = nol;
-            });
-        })
-    }, 1000);
+// const data = [
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Choynak",
+//         text: "Bu yangi tavar",
+//         narxi: "15000 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Kitob",
+//         text: "Bu yangi tavar",
+//         narxi: "10000 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Choy",
+//         text: "Bu yangi tavar",
+//         narxi: "1000 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Chontak",
+//         text: "Bosh",
+//         narxi: "0 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Chinni",
+//         text: "Bu yangi tavar",
+//         narxi: "150000 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Pioz",
+//         text: "Bu tavar bozordan",
+//         narxi: "5999 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Oy",
+//         text: "Bu yangi tavar qomagan",
+//         narxi: "Be baxo"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Chualchang",
+//         text: "Bu yangi tavar",
+//         narxi: "0 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Ertak",
+//         text: "Bu yangi tavar",
+//         narxi: "500 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "On sakkiz",
+//         text: "Bu yangi tavar",
+//         narxi: "18000 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Teskari",
+//         text: "Bu yangi tavar",
+//         narxi: "00051 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Bugagagaga",
+//         text: "Bu yangi tavar",
+//         narxi: "Be baxo"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Choynak",
+//         text: "Bu yangi tavar",
+//         narxi: "15000 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Kitob",
+//         text: "Bu yangi tavar",
+//         narxi: "10000 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Choy",
+//         text: "Bu yangi tavar",
+//         narxi: "1000 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Chontak",
+//         text: "Bosh",
+//         narxi: "0 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Chinni",
+//         text: "Bu yangi tavar",
+//         narxi: "150000 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Pioz",
+//         text: "Bu tavar bozordan",
+//         narxi: "5999 som"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Oy",
+//         text: "Bu yangi tavar qomagan",
+//         narxi: "Be baxo"
+//     },
+//     {
+//         img: "../img/choynak.jpg",
+//         title: "Chualchang",
+//         text: "Bu yangi tavar",
+//         narxi: "0 som"
+//     },
+// ]
+// function addUser() {
+//     let result = "";
+//     setTimeout(() => {
+//         data.forEach((user) => {
+//             result += `<li class="item" >
+//             <img class="img" src="${user.img}">
+//             <h1 class="title"> ${user.title}</h1>
+//             <p class="text"> ${user.text}</p>
+//             <b class="bold"> ${user.narxi}</b>
+//             <h1 class="h1">0</h1>
+//             <div class="div">
+//                 <button class="qoshish btn" >+</button>
+//                 <button class="resett  btn" >0</button>
+//                 <button class="ayirish btn" >-</button>
+//             </div>
+//             </li>`
+//         })
+//         document.getElementById("list").innerHTML = result;
+//         // 
+//         document.querySelectorAll(".item").forEach((item) => {
+//             let nomber = item.querySelector(".h1")
+//             let nol = 0;
+//             let qoshish = item.querySelector(".qoshish")
+//             qoshish.addEventListener("click", () => {
+//                 nol++;
+//                 nomber.textContent = nol;
+//             });
+//             let ayirish = item.querySelector(".ayirish")
+//             ayirish.addEventListener("click", () => {
+//                 nol--;
+//                 nomber.textContent = nol;
+//             });
+//             let reset = item.querySelector(".resett")
+//             reset.addEventListener("click", () => {
+//                 nol = 0;
+//                 nomber.textContent = nol;
+//             });
+//         })
+//     }, 1000);
+// }
+// addUser();
+// ==============================
+// ==============================
+// DATA FACE API
+let card = document.getElementById("card");
+function app() {
+    fetch('https://jsonplaceholder.typicode.com/users')
+      .then(response => response.json())
+      .then(data =>{
+        data.forEach(item => {
+            card.innerHTML += `
+            <li class="item">
+                <img class="img" src="https://picsum.photos/id/1083
+                /200/300" alt="">
+                <p class="text">${item.id}</p>
+                <b class="text">${item.name}</b>
+                <h2 class="title">${item.username}</h2>
+                <a class="link" href="${item.email}">${item.email}</a>
+            </li>
+            `
+        });
+      })
 }
-addUser();
-
-
-
+app()
 
 
