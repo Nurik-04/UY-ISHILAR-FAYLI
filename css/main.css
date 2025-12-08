@@ -218,21 +218,21 @@
 /* --------------------------------------------------------- */
 /* --------------------------------------------------------- */
 /* DATA FECE API */
-.father{
+/* .father{
     width: 100%;
     height: 700px;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-a;
     align-items: center;
     flex-wrap: wrap;
     border: 1px solid red;
-}
-.item{
+} */
+/* .item{
     width: 220px;
     height: 300px;
     border: 1px solid rebeccapurple;
     text-align: center;
-    align-content: center;
+    align-content: center; */
     /* background:  linear-gradient(); */
     /* background: repeating-radial-gradient(circle, red 0, red 10px, blue 10px, blue 20px); */
     /* background: repeating-conic-gradient(red 0 10deg, blue 10deg 20deg); */
@@ -242,33 +242,40 @@
     /* background: repeating-linear-gradient(45deg, red 0, red 10px, blue 10px, blue 20px); */
     /* background: conic-gradient(red, yellow, green, blue); */
     /* background: radial-gradient(circle, red, blue); */
-    background: linear-gradient(to right, rgb(51, 59, 51), rgb(186, 109, 46));
+    /* background: linear-gradient(to right, rgb(51, 59, 51), rgb(186, 109, 46));
     border-radius: 20px;
-}
-.item:hover{
+} */
+/* .item:hover{
     transition: 0.5s all;
     transform: scale(1.1) translateY(-30px);
     border-radius: 20%;
-}
-.img{
+} */
+/* .img{
     width: 200px;
     height: 65%;
     border-radius: 10%;
     border: 2px solid wheat;
-}
-.img:hover{
+} */
+/* .img:hover{
     filter: drop-shadow(1px 1px 20px wheat);
-}
-.text{
+} */
+/* .text{
     font-size: 18px;
     color: wheat;
-
-}
-.title{
+} */
+/* .title{
     font-size: 25px;
     color: wheat;
-}
-.link{
+} */
+/* .link{
     color: wheat;
-}
+} */
+/* -------------------------------------------------------------------------------- */
+/* -------------------------------------------------------------------------------- */
+
+
+
+
+
+
 

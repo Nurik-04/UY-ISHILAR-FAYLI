@@ -220,25 +220,77 @@
 // ==============================
 // ==============================
 // DATA FACE API
-let card = document.getElementById("card");
-function app() {
-    fetch('https://jsonplaceholder.typicode.com/users')
-      .then(response => response.json())
-      .then(data =>{
-        data.forEach(item => {
-            card.innerHTML += `
-            <li class="item">
-                <img class="img" src="https://picsum.photos/id/1083
-                /200/300" alt="">
-                <p class="text">${item.id}</p>
-                <b class="text">${item.name}</b>
-                <h2 class="title">${item.username}</h2>
-                <a class="link" href="${item.email}">${item.email}</a>
-            </li>
-            `
-        });
-      })
-}
-app()
+// let card = document.getElementById("card");
+// function app() {
+//   fetch('https://jsonplaceholder.typicode.com/users')
+//     .then(response => response.json())
+//     .then(data => {
+//       data.forEach(item => {
+//         card.innerHTML += `
+//             <li class="item">
+//                 <img class="img" src="https://picsum.photos/id/1083
+//                 /200/300" alt="">
+//                 <p class="text">${item.id}</p>
+//                 <b class="text">${item.name}</b>
+//                 <h2 class="title">${item.username}</h2>
+//                 <a class="link" href="${item.email}">${item.email}</a>
+//             </li>
+//             `
+//       });
+//     })
+// }
+// app()
+// -------------------------------------------------------------
+// -------------------------------------------------------------
+// USER  email
+// let btn =document.getElementById("btn");
+// function user() {
+//   let email =document.getElementById("email").value;
+//   let password =document.getElementById("password").value;
+//   let messag =document.getElementById("messag");
+
+//   let realemail = "Gaz@gmail.com"
+//   let realpassword = "734";
+
+//   if (email === realemail && password === realpassword){
+//     messag.innerHTML="Perfect";
+//     messag.style.color="green";
+//   }else{
+//     messag.innerHTML="BAN uch oyga";
+//     messag.style.color="red";
+//   }
+// }
+// -----------------------------------------------------------
+// let messag = document.getElementById("messag");
+// let btn = document.getElementById("btn");
+
+// btn.addEventListener("click", function (e) {
+//   e.preventDefault();
+//   let email = document.getElementById("email").value;
+//   let password = document.getElementById("password").value;
+
+//   let realemail = "Gaz@gmail.com"
+//   let realpassword = "734";
+
+//   if (email === realemail && password === realpassword) {
+//     messag.innerHTML = "Perfect";
+//     messag.style.color = "green";
+//   } else {
+//     messag.innerHTML = "BAN uch oyga";
+//     messag.style.color = "red";
+//   }
+// })
+
+
+
+
+
+
+
+
+
+
+
+
 
 
